@@ -1,0 +1,9 @@
+# Portfolio repository allowlist: publish the project documentation,
+# self-contained notebook, external test images, and this file.
+*
+
+!.gitignore
+!README.md
+!CIFAR10_classifier.ipynb
+!custom_test_images/
+!custom_test_images/**
